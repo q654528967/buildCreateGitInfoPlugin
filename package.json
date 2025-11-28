@@ -1,7 +1,7 @@
 {
-  "name": "webpack-git-info-plugin",
+  "name": "build-create-git-info-plugin",
   "version": "1.0.0",
-  "description": "A webpack plugin that generates build information with git commit details",
+  "description": "一个强大的webpack插件，用于生成包含Git提交详情和构建信息的JSON文件，并提供美观的控制台输出",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -14,16 +14,16 @@
     "version",
     "commit"
   ],
-  "author": "",
+  "author": "q654528967",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/q654528967/buildCreateGitInfoPlugin.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/q654528967/buildCreateGitInfoPlugin/issues"
   },
-  "homepage": "",
+  "homepage": "https://github.com/q654528967/buildCreateGitInfoPlugin#readme",
   "peerDependencies": {
     "webpack": ">=4.0.0"
   },

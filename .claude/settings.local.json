@@ -3,7 +3,11 @@
     "allow": [
       "Bash(move:*)",
       "Bash(del:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(npm view webpack-git-info-plugin)",
+      "Bash(npm view build-create-git-info-plugin)"
     ],
     "deny": [],
     "ask": []
