@@ -1,0 +1,33 @@
+{
+  "name": "webpack-git-info-plugin",
+  "version": "1.0.0",
+  "description": "A webpack plugin that generates build information with git commit details",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "webpack",
+    "plugin",
+    "git",
+    "build-info",
+    "version",
+    "commit"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "peerDependencies": {
+    "webpack": ">=4.0.0"
+  },
+  "engines": {
+    "node": ">=10.0.0"
+  }
+}
